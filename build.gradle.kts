@@ -269,7 +269,7 @@ fun createVersion(): String {
     // Bump the version accordingly
     if (!isRelease()) {
         val components = newestVersion.split(".")
-        val patchVersion = components[2].toInt() + 1
+        val patchVersion = (components.getOrNull(2)?.toIntOrNull() ?: -1) + 1
         newestVersion = "${components[0]}.${components[1]}.$patchVersion"
     }
 

@@ -7,3 +7,6 @@
 [submodule "fml/v12"]
 	path = fml/v12
 	url = https://github.com/KiltMC/FancyModLoader.git
+[submodule "fml/v13"]
+	path = fml/v13
+	url = https://github.com/neoforged/FancyModLoader.git
